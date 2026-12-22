@@ -4,8 +4,11 @@
 # subdomain donate.johengaming.store.
 # ---------------------------------------------------------------------------
 
-Options -Indexes
 DirectoryIndex index.html
+
+# Cadangan bila mod_rewrite tidak aktif: rute SPA tetap dilayani index.html
+# (bukan halaman 404 Hostinger).
+ErrorDocument 404 /index.html
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
