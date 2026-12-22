@@ -1,0 +1,1 @@
+import{r as e,t}from"./react-vendor-B8DSyJfJ.js";var n=t();function r({href:t,children:r,...i}){return(0,n.jsx)(e,{to:t||`#`,...i,children:r})}export{r as t};

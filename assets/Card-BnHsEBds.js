@@ -1,0 +1,1 @@
+import"./rolldown-runtime-XKyaHtl9.js";import{f as e,t}from"./react-vendor-B8DSyJfJ.js";e();var n=t();function r({children:e,className:t=``,as:r=`div`,...i}){return(0,n.jsx)(r,{className:`jd-surface text-[#10264D] ${t}`,...i,children:e})}export{r as t};

@@ -1,0 +1,1 @@
+var e=`https://donate.johengaming.store`.replace(/\/$/,``),t=e.replace(/^https?:\/\//,``);`${e}`;export{e as n,t};

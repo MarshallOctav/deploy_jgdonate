@@ -1,0 +1,1 @@
+var e=e=>e==null||isNaN(e)?`Rp 0`:`Rp `+Number(e).toLocaleString(`id-ID`);export{e as t};
